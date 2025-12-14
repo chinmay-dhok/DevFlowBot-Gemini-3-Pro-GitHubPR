@@ -1,0 +1,21 @@
+[
+    {
+        "ticket_id": "TICKET-20241215-001",
+        "title": "Fix Header Alignment",
+        "requested_by": "user@osmos.ai",
+        "status": "COMPLETED",
+        "created_at": "2024-12-15T10:00:00",
+        "completed_at": "2024-12-15T10:05:00",
+        "token_usage": 3540,
+        "pr_url": "https://github.com/username/repo/pull/42"
+    },
+    {
+        "ticket_id": "TICKET-20241215-002",
+        "title": "Add Dark Mode",
+        "requested_by": "user@osmos.ai",
+        "status": "BLOCKED",
+        "created_at": "2024-12-15T11:00:00",
+        "token_usage": 120,
+        "blocking_reason": "Security Policy Violation: Secret Key Detected"
+    }
+]

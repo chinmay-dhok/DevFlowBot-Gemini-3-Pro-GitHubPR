@@ -1,0 +1,21 @@
+{
+    "<thread_id_hash>": {
+        "state": "COMPLETED",
+        "thread_id": "<gmail_message_id>",
+        "ticket_id": "TICKET-20241215-001",
+        "initial_user_request": "Make the header sticky.",
+        "last_plan": "1. Modify src/components/Header.css...",
+        "modified_files": [
+            "src/components/Header.css"
+        ],
+        "refinement_history": [
+            {
+                "timestamp": "2024-12-15T10:02:00",
+                "feedback": "Make it blue instead of red.",
+                "plan": "Update background-color to blue.",
+                "diff_summary": "Diff content..."
+            }
+        ],
+        "total_tokens": 4250
+    }
+}

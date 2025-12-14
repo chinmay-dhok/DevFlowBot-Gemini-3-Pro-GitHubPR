@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+beautifulsoup4
+markdown
+PyGithub
+GitPython
+requests
