@@ -47,8 +47,8 @@
 
 1.  **Clone the Agent**
     ```bash
-    git clone https://github.com/chinmaydhok-osmos/CodeCrafterAgent.git
-    cd CodeCrafterAgent
+    git clone https://github.com/chinmay-dhok/DevFlowBot-Gemini-3-Pro-GitHubPR.git
+    cd DevFlowBot-Gemini-3-Pro-GitHubPR
     ```
 
 2.  **Install Dependencies**
